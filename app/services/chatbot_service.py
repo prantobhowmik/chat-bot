@@ -23,9 +23,9 @@ async def generate_chat_response(messages: list[Dict[str, Any]]) -> AsyncGenerat
     response = client.chat.completions.create(
         model="mistralai/mistral-small-3.1-24b-instruct",
         messages=[system_prompt] + messages,
-        temperature=0.6,
+        temperature=0.65,
         top_p=0.9,
-        frequency_penalty=0.2,
+        frequency_penalty=0.3,
         presence_penalty=0.2,
         stream=True,
     )
