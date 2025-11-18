@@ -17,4 +17,4 @@ app.include_router(chatbot_route.router, prefix="/api", tags=["Chat"])
 
 @app.get("/")
 def root():
-    return {"message": "🚀 AI Backend is running successfully"}
+    return {"message": "AI Backend is running successfully"}
