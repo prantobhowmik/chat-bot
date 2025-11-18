@@ -2,7 +2,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from app.routes import chatbot_route
 
-app = FastAPI(title="AI Training Backend")
+app = FastAPI(title="chatbot backend service!")
 
 # Middleware
 app.add_middleware(
